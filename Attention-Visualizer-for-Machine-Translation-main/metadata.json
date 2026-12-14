@@ -1,0 +1,6 @@
+{
+  "name": "LexiScope NMT",
+  "description": "Interactive neural machine translation attention visualizer powered by a trained multi-layer recurrent sequence-to-sequence model with multi-head attention.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
